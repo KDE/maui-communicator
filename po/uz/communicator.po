@@ -1,0 +1,180 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: communicator\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:51+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/main.cpp:50
+#, kde-format
+msgid "Organize and sync your contacts."
+msgstr "Kontaktlaringizni tartibga soling va sinxronlang."
+
+#: src/main.cpp:55
+#, kde-format
+msgid "Developer"
+msgstr "Dasturçi"
+
+#: src/main.qml:42
+#, kde-format
+msgid "Favorites"
+msgstr "Saralanganlar"
+
+#: src/main.qml:51
+#, kde-format
+msgid "There're no favorite contacts"
+msgstr "Sevimli kontaktlar yöq"
+
+#: src/main.qml:52
+#, kde-format
+msgid "You can mark as favorite your contacts to quickly access them"
+msgstr "Tez kiriş uçun kontaktlaringizni sevimli sifatida belgilaşingiz mumkin"
+
+#: src/main.qml:59
+#, kde-format
+msgid "Contacts"
+msgstr "Kontaktlar"
+
+#: src/main.qml:68
+#, kde-format
+msgid "There're no contacts"
+msgstr "Kontaktlar yöq"
+
+#: src/main.qml:69
+#, kde-format
+msgid "You can add new contacts"
+msgstr "Yangi kontaktlar qöşişingiz mumkin"
+
+#: src/views/contacts/ContactPage.qml:38
+#, kde-format
+msgid "Fav"
+msgstr "Sevimli"
+
+#: src/views/contacts/ContactPage.qml:58
+#, kde-format
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#: src/views/contacts/ContactPage.qml:64
+#, kde-format
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: src/views/contacts/ContactPage.qml:76
+#, kde-format
+msgid "Save"
+msgstr "Saqlaş"
+
+#: src/views/contacts/ContactPage.qml:95
+#, kde-format
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: src/views/contacts/ContactPage.qml:108
+#, kde-format
+msgid "Remove contact..."
+msgstr "Kontaktni öçiriş..."
+
+#: src/views/contacts/ContactPage.qml:109
+#, kde-format
+msgid ""
+"Are you sure you want to remove this contact? This action can not be undone."
+msgstr ""
+"Haqiqatan ham bu kontaktni öçirmoqçimisiz? Bu amalni ortga qaytarib bölmaydi."
+
+#: src/views/contacts/ContactPage.qml:240
+#, kde-format
+msgid "Account"
+msgstr "Hisob"
+
+#: src/views/contacts/ContactPage.qml:264
+#, kde-format
+msgid "Name"
+msgstr "Nomi"
+
+#: src/views/contacts/ContactPage.qml:288
+#, kde-format
+msgid "Phone"
+msgstr "Telefon"
+
+#: src/views/contacts/ContactPage.qml:303
+#: src/views/contacts/ContactPage.qml:363 src/widgets/MessageComposer.qml:74
+#, kde-format
+msgid "Message"
+msgstr "Xabar"
+
+#: src/views/contacts/ContactPage.qml:317
+#, kde-format
+msgid "Call"
+msgstr "Qönğiroq qiliş"
+
+#: src/views/contacts/ContactPage.qml:329
+#: src/views/contacts/ContactPage.qml:376
+#, kde-format
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: src/views/contacts/ContactPage.qml:348
+#, kde-format
+msgid "Email"
+msgstr "Elektron poçta"
+
+#: src/views/contacts/ContactPage.qml:395
+#, kde-format
+msgid "Organization"
+msgstr "Taşkilot"
+
+#: src/views/contacts/ContactPage.qml:418
+#, kde-format
+msgid "Title"
+msgstr "Sarlavha"
+
+#: src/views/contacts/ContactsView.qml:60
+#, kde-format
+msgid "Search %1 contacts"
+msgstr "%1 ta kontaktdan qidiriş"
+
+#: src/views/contacts/ContactsView.qml:319
+#, kde-format
+msgid "Unsaved changes"
+msgstr "Saqlanmagan özgarişlar"
+
+#: src/views/contacts/ContactsView.qml:320
+#, kde-format
+msgid ""
+"You have unsaved changes. Do you want to go back and save them or discard "
+"all changes?"
+msgstr ""
+"Saqlanmagan özgarişlar mavjud. Ortga qaytib ularni saqlaysizmi yoki barça "
+"özgarişlarni bekor qilasizmi?"
+
+#: src/views/contacts/ContactsView.qml:358
+#, kde-format
+msgid "New contact added"
+msgstr "Yangi kontakt qöşildi"
+
+#: src/widgets/MessageComposer.qml:19
+#, kde-format
+msgid "Send"
+msgstr "Yuboriş"
+
+#: src/widgets/MessageComposer.qml:33
+#, kde-format
+msgid "Message sent"
+msgstr "Xabar yuborildi"
+
+#: src/widgets/MessageComposer.qml:64
+#, kde-format
+msgid "Subject"
+msgstr "Mavzu"
